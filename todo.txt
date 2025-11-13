@@ -1,0 +1,6 @@
+-add states for objects
+-viewport to follow player
+-level editor
+-NPCs
+-Experiment with different collision check techniques
+-add terminal velocity so groundrays dont break
